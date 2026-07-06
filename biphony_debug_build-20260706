@@ -1,0 +1,1089 @@
+Script started on 2026-07-06 13:34:02+00:00 [TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="120" LINES="30"]
+[?2004h]0;te5ghub@ecchbn02: ~/nsf_agora/biphony[01;32mte5ghub@ecchbn02[00m:[01;34m~/nsf_agora/biphony[00m$ exitsudo apt-get install -y rustup build-essential cmake libclang-dev[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cexit[K[Kcargo build --se[K[Kessential
+[?2004l[1m[91merror:[0m unexpected argument '[1m[33m--essential[0m' found
+
+[1m[92mUsage:[0m [1m[96mcargo build[0m [36m[OPTIONS][0m
+
+For more information, try '[1m[96m--help[0m'.
+[?2004h]0;te5ghub@ecchbn02: ~/nsf_agora/biphony[01;32mte5ghub@ecchbn02[00m:[01;34m~/nsf_agora/biphony[00m$ cargo build --essentialexit[Ksudo apt-get install -y rustup build-essential cmake libclang-dev[19Pupdate && sudo apt-get upgrade -y[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[14Pls traces/XR_emulator_traces/11/[K-las[Kcd biphony[5Pls -lgit clone https://github.com/williamsentosa95/multipath-network-emulator[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo apt install protobuf-compiler libprotobuf-dev autotools-dev dh-autoreconf iptables pkg-config dnsmasq-base debhelper libxcb-present-dev libcairo2-dev libpango1.0-dev libtar-dev[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ccd ..[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo apt install protobuf-compiler libprotobuf-dev autotools-dev dh-autoreconf iptables pkg-config dnsmasq-base debhelper libxcb-present-dev libcairo2-dev libpango1.0-dev libtar-dev[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[10Pgit clone https://github.com/williamsentosa95/multipath-network-emulator
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cls -l[Kcd biphony[3Pls -lastraces/XR_emulator_traces/11/sudo apt-get update && sudo apt-get upgrade -yinstall -y rustup build-essential cmake libclang-dev[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cexit[Kcargo build --essential[Kcargo build --essential[Kcargo bul[Kild --release
+[?2004l[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+   [1m[94m--> [0moctets/src/lib.rs:474:22
+    [1m[94m|[0m
+[1m[94m474[0m [1m[94m|[0m     pub fn get_bytes(&mut self, len: usize) -> Result<Octets> {
+    [1m[94m|[0m                      [1m[33m^^^^^^^^^[0m                        [1m[33m^^^^^^[0m [1m[33mthe same lifetime is hidden here[0m
+    [1m[94m|[0m                      [1m[33m|[0m
+    [1m[94m|[0m                      [1m[33mthe lifetime is elided here[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+    [1m[94m= [0m[1mnote[0m: `#[warn(mismatched_lifetime_syntaxes)]` on by default
+[1m[96mhelp[0m: use `'_` for type paths
+    [1m[94m|[0m
+[1m[94m474[0m [1m[94m| [0m    pub fn get_bytes(&mut self, len: usize) -> Result<Octets[92m<'_>[0m> {
+    [1m[94m|[0m                                                             [92m++++[0m
+
+[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+   [1m[94m--> [0moctets/src/lib.rs:491:26
+    [1m[94m|[0m
+[1m[94m491[0m [1m[94m|[0m     pub fn get_bytes_mut(&mut self, len: usize) -> Result<OctetsMut> {
+    [1m[94m|[0m                          [1m[33m^^^^^^^^^[0m                        [1m[33m^^^^^^^^^[0m [1m[33mthe same lifetime is hidden here[0m
+    [1m[94m|[0m                          [1m[33m|[0m
+    [1m[94m|[0m                          [1m[33mthe lifetime is elided here[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+[1m[96mhelp[0m: use `'_` for type paths
+    [1m[94m|[0m
+[1m[94m491[0m [1m[94m| [0m    pub fn get_bytes_mut(&mut self, len: usize) -> Result<OctetsMut[92m<'_>[0m> {
+    [1m[94m|[0m                                                                    [92m++++[0m
+
+[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+   [1m[94m--> [0moctets/src/lib.rs:508:37
+    [1m[94m|[0m
+[1m[94m508[0m [1m[94m|[0m     pub fn get_bytes_with_u8_length(&mut self) -> Result<Octets> {
+    [1m[94m|[0m                                     [1m[33m^^^^^^^^^[0m            [1m[33m^^^^^^[0m [1m[33mthe same lifetime is hidden here[0m
+    [1m[94m|[0m                                     [1m[33m|[0m
+    [1m[94m|[0m                                     [1m[33mthe lifetime is elided here[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+[1m[96mhelp[0m: use `'_` for type paths
+    [1m[94m|[0m
+[1m[94m508[0m [1m[94m| [0m    pub fn get_bytes_with_u8_length(&mut self) -> Result<Octets[92m<'_>[0m> {
+    [1m[94m|[0m                                                                [92m++++[0m
+
+[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+   [1m[94m--> [0moctets/src/lib.rs:516:38
+    [1m[94m|[0m
+[1m[94m516[0m [1m[94m|[0m     pub fn get_bytes_with_u16_length(&mut self) -> Result<Octets> {
+    [1m[94m|[0m                                      [1m[33m^^^^^^^^^[0m            [1m[33m^^^^^^[0m [1m[33mthe same lifetime is hidden here[0m
+    [1m[94m|[0m                                      [1m[33m|[0m
+    [1m[94m|[0m                                      [1m[33mthe lifetime is elided here[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+[1m[96mhelp[0m: use `'_` for type paths
+    [1m[94m|[0m
+[1m[94m516[0m [1m[94m| [0m    pub fn get_bytes_with_u16_length(&mut self) -> Result<Octets[92m<'_>[0m> {
+    [1m[94m|[0m                                                                 [92m++++[0m
+
+[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+   [1m[94m--> [0moctets/src/lib.rs:524:41
+    [1m[94m|[0m
+[1m[94m524[0m [1m[94m|[0m     pub fn get_bytes_with_varint_length(&mut self) -> Result<Octets> {
+    [1m[94m|[0m                                         [1m[33m^^^^^^^^^[0m            [1m[33m^^^^^^[0m [1m[33mthe same lifetime is hidden here[0m
+    [1m[94m|[0m                                         [1m[33m|[0m
+    [1m[94m|[0m                                         [1m[33mthe lifetime is elided here[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+[1m[96mhelp[0m: use `'_` for type paths
+    [1m[94m|[0m
+[1m[94m524[0m [1m[94m| [0m    pub fn get_bytes_with_varint_length(&mut self) -> Result<Octets[92m<'_>[0m> {
+    [1m[94m|[0m                                                                    [92m++++[0m
+
+[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+   [1m[94m--> [0moctets/src/lib.rs:531:23
+    [1m[94m|[0m
+[1m[94m531[0m [1m[94m|[0m     pub fn peek_bytes(&mut self, len: usize) -> Result<Octets> {
+    [1m[94m|[0m                       [1m[33m^^^^^^^^^[0m                        [1m[33m^^^^^^[0m [1m[33mthe same lifetime is hidden here[0m
+    [1m[94m|[0m                       [1m[33m|[0m
+    [1m[94m|[0m                       [1m[33mthe lifetime is elided here[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+[1m[96mhelp[0m: use `'_` for type paths
+    [1m[94m|[0m
+[1m[94m531[0m [1m[94m| [0m    pub fn peek_bytes(&mut self, len: usize) -> Result<Octets[92m<'_>[0m> {
+    [1m[94m|[0m                                                              [92m++++[0m
+
+[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+   [1m[94m--> [0moctets/src/lib.rs:546:27
+    [1m[94m|[0m
+[1m[94m546[0m [1m[94m|[0m     pub fn peek_bytes_mut(&mut self, len: usize) -> Result<OctetsMut> {
+    [1m[94m|[0m                           [1m[33m^^^^^^^^^[0m                        [1m[33m^^^^^^^^^[0m [1m[33mthe same lifetime is hidden here[0m
+    [1m[94m|[0m                           [1m[33m|[0m
+    [1m[94m|[0m                           [1m[33mthe lifetime is elided here[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+[1m[96mhelp[0m: use `'_` for type paths
+    [1m[94m|[0m
+[1m[94m546[0m [1m[94m| [0m    pub fn peek_bytes_mut(&mut self, len: usize) -> Result<OctetsMut[92m<'_>[0m> {
+    [1m[94m|[0m                                                                     [92m++++[0m
+
+[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+   [1m[94m--> [0moctets/src/lib.rs:580:21
+    [1m[94m|[0m
+[1m[94m580[0m [1m[94m|[0m     pub fn split_at(&mut self, off: usize) -> Result<(OctetsMut, OctetsMut)> {
+    [1m[94m|[0m                     [1m[33m^^^^^^^^^[0m                         [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^^^^[0m [1m[33mthe same lifetime is hidden here[0m
+    [1m[94m|[0m                     [1m[33m|[0m                                 [1m[33m|[0m
+    [1m[94m|[0m                     [1m[33m|[0m                                 [1m[33mthe same lifetime is hidden here[0m
+    [1m[94m|[0m                     [1m[33mthe lifetime is elided here[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+[1m[96mhelp[0m: use `'_` for type paths
+    [1m[94m|[0m
+[1m[94m580[0m [1m[94m| [0m    pub fn split_at(&mut self, off: usize) -> Result<(OctetsMut[92m<'_>[0m, OctetsMut[92m<'_>[0m)> {
+    [1m[94m|[0m                                                                [92m++++[0m           [92m++++[0m
+
+[1m[33mwarning[0m: `octets` (lib) generated 8 warnings (run `cargo fix --lib -p octets` to apply 8 suggestions)
+[1m[33mwarning[0m[1m: unnecessary parentheses around closure body[0m
+   [1m[94m--> [0mquiche/src/ranges.rs:316:29
+    [1m[94m|[0m
+[1m[94m316[0m [1m[94m|[0m             .map(|(&s, &e)| (s..e))
+    [1m[94m|[0m                             [1m[33m^[0m    [1m[33m^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_parens)]` (part of `#[warn(unused)]`) on by default
+[1m[96mhelp[0m: remove these parentheses
+    [1m[94m|[0m
+[1m[94m316[0m [91m- [0m            .map(|(&s, &e)| [91m([0ms..e[91m)[0m)
+[1m[94m316[0m [92m+ [0m            .map(|(&s, &e)| s..e)
+    [1m[94m|[0m
+
+[1m[33mwarning[0m[1m: unnecessary parentheses around closure body[0m
+   [1m[94m--> [0mquiche/src/ranges.rs:332:29
+    [1m[94m|[0m
+[1m[94m332[0m [1m[94m|[0m             .map(|(&s, &e)| (s..e))
+    [1m[94m|[0m                             [1m[33m^[0m    [1m[33m^[0m
+    [1m[94m|[0m
+[1m[96mhelp[0m: remove these parentheses
+    [1m[94m|[0m
+[1m[94m332[0m [91m- [0m            .map(|(&s, &e)| [91m([0ms..e[91m)[0m)
+[1m[94m332[0m [92m+ [0m            .map(|(&s, &e)| s..e)
+    [1m[94m|[0m
+
+[1m[33mwarning[0m[1m: unnecessary parentheses around closure body[0m
+   [1m[94m--> [0mquiche/src/ranges.rs:339:29
+    [1m[94m|[0m
+[1m[94m339[0m [1m[94m|[0m             .map(|(&s, &e)| (s..e))
+    [1m[94m|[0m                             [1m[33m^[0m    [1m[33m^[0m
+    [1m[94m|[0m
+[1m[96mhelp[0m: remove these parentheses
+    [1m[94m|[0m
+[1m[94m339[0m [91m- [0m            .map(|(&s, &e)| [91m([0ms..e[91m)[0m)
+[1m[94m339[0m [92m+ [0m            .map(|(&s, &e)| s..e)
+    [1m[94m|[0m
+
+[1m[33mwarning[0m[1m: variable does not need to be mutable[0m
+    [1m[94m--> [0mquiche/src/lib.rs:3755:17
+     [1m[94m|[0m
+[1m[94m3755[0m [1m[94m|[0m             let mut coalesced_counter = 0;
+     [1m[94m|[0m                 [1m[94m----[0m[1m[33m^^^^^^^^^^^^^^^^^[0m
+     [1m[94m|[0m                 [1m[94m|[0m
+     [1m[94m|[0m                 [1m[94mhelp: remove this `mut`[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `coalesced_counter`[0m
+    [1m[94m--> [0mquiche/src/lib.rs:3755:17
+     [1m[94m|[0m
+[1m[94m3755[0m [1m[94m|[0m             let mut coalesced_counter = 0;
+     [1m[94m|[0m                 [1m[33m^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_coalesced_counter`[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `pns_path_id`[0m
+    [1m[94m--> [0mquiche/src/lib.rs:4419:29
+     [1m[94m|[0m
+[1m[94m4419[0m [1m[94m|[0m                         let pns_path_id = paths.pid_from_path_id(space_id);
+     [1m[94m|[0m                             [1m[33m^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_pns_path_id`[0m
+
+[1m[33mwarning[0m[1m: variable does not need to be mutable[0m
+    [1m[94m--> [0mquiche/src/lib.rs:5762:17
+     [1m[94m|[0m
+[1m[94m5762[0m [1m[94m|[0m             let mut coalesced_counter = 0;
+     [1m[94m|[0m                 [1m[94m----[0m[1m[33m^^^^^^^^^^^^^^^^^[0m
+     [1m[94m|[0m                 [1m[94m|[0m
+     [1m[94m|[0m                 [1m[94mhelp: remove this `mut`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `coalesced_counter`[0m
+    [1m[94m--> [0mquiche/src/lib.rs:5762:17
+     [1m[94m|[0m
+[1m[94m5762[0m [1m[94m|[0m             let mut coalesced_counter = 0;
+     [1m[94m|[0m                 [1m[33m^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_coalesced_counter`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `pns_path_id`[0m
+    [1m[94m--> [0mquiche/src/lib.rs:6438:29
+     [1m[94m|[0m
+[1m[94m6438[0m [1m[94m|[0m                         let pns_path_id = paths.pid_from_path_id(space_id);
+     [1m[94m|[0m                             [1m[33m^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_pns_path_id`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `alpha`[0m
+  [1m[94m--> [0mquiche/src/scheduling.rs:59:5
+   [1m[94m|[0m
+[1m[94m59[0m [1m[94m|[0m     alpha: f64,
+   [1m[94m|[0m     [1m[33m^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_alpha`[0m
+
+[1m[33mwarning[0m[1m: variable `force_LLC` should have a snake case name[0m
+    [1m[94m--> [0mquiche/src/lib.rs:4353:21
+     [1m[94m|[0m
+[1m[94m4353[0m [1m[94m|[0m             let mut force_LLC = true;
+     [1m[94m|[0m                     [1m[33m^^^^^^^^^[0m [1m[33mhelp: convert the identifier to snake case: `force_llc`[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(non_snake_case)]` (part of `#[warn(nonstandard_style)]`) on by default
+
+[1m[33mwarning[0m[1m: variable `force_LLC` should have a snake case name[0m
+    [1m[94m--> [0mquiche/src/lib.rs:6372:21
+     [1m[94m|[0m
+[1m[94m6372[0m [1m[94m|[0m             let mut force_LLC = true;
+     [1m[94m|[0m                     [1m[33m^^^^^^^^^[0m [1m[33mhelp: convert the identifier to snake case: `force_llc`[0m
+
+[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+    [1m[94m--> [0mquiche/src/lib.rs:9806:30
+     [1m[94m|[0m
+[1m[94m9806[0m [1m[94m|[0m     pub fn source_id_on_path(&self, path_id: PathId) -> Option<ConnectionId> {
+     [1m[94m|[0m                              [1m[33m^^^^^[0m [1m[33mthe lifetime is elided here[0m [1m[33m^^^^^^^^^^^^[0m [1m[33mthe same lifetime is hidden here[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+     [1m[94m= [0m[1mnote[0m: `#[warn(mismatched_lifetime_syntaxes)]` on by default
+[1m[96mhelp[0m: use `'_` for type paths
+     [1m[94m|[0m
+[1m[94m9806[0m [1m[94m| [0m    pub fn source_id_on_path(&self, path_id: PathId) -> Option<ConnectionId[92m<'_>[0m> {
+     [1m[94m|[0m                                                                            [92m++++[0m
+
+[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+    [1m[94m--> [0mquiche/src/lib.rs:9820:22
+     [1m[94m|[0m
+[1m[94m9820[0m [1m[94m|[0m     pub fn source_id(&self) -> ConnectionId {
+     [1m[94m|[0m                      [1m[33m^^^^^[0m     [1m[33m^^^^^^^^^^^^[0m [1m[33mthe same lifetime is hidden here[0m
+     [1m[94m|[0m                      [1m[33m|[0m
+     [1m[94m|[0m                      [1m[33mthe lifetime is elided here[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+[1m[96mhelp[0m: use `'_` for type paths
+     [1m[94m|[0m
+[1m[94m9820[0m [1m[94m| [0m    pub fn source_id(&self) -> ConnectionId[92m<'_>[0m {
+     [1m[94m|[0m                                            [92m++++[0m
+
+[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+    [1m[94m--> [0mquiche/src/lib.rs:9838:23
+     [1m[94m|[0m
+[1m[94m9838[0m [1m[94m|[0m     pub fn source_ids(&self) -> impl Iterator<Item = &ConnectionId> {
+     [1m[94m|[0m                       [1m[33m^^^^^[0m                          [1m[33m^^^^^^^^^^^^^[0m
+     [1m[94m|[0m                       [1m[33m|[0m                              [1m[33m||[0m
+     [1m[94m|[0m                       [1m[33m|[0m                              [1m[33m|the same lifetime is hidden here[0m
+     [1m[94m|[0m                       [1m[33m|[0m                              [1m[33mthe same lifetime is elided here[0m
+     [1m[94m|[0m                       [1m[33mthe lifetime is elided here[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+[1m[96mhelp[0m: use `'_` for type paths
+     [1m[94m|[0m
+[1m[94m9838[0m [1m[94m| [0m    pub fn source_ids(&self) -> impl Iterator<Item = &ConnectionId[92m<'_>[0m> {
+     [1m[94m|[0m                                                                   [92m++++[0m
+
+[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+    [1m[94m--> [0mquiche/src/lib.rs:9852:9
+     [1m[94m|[0m
+[1m[94m9852[0m [1m[94m|[0m         &self, path_id: PathId,
+     [1m[94m|[0m         [1m[33m^^^^^[0m [1m[33mthe lifetime is elided here[0m
+[1m[94m9853[0m [1m[94m|[0m     ) -> Option<ConnectionId> {
+     [1m[94m|[0m                 [1m[33m^^^^^^^^^^^^[0m [1m[33mthe same lifetime is hidden here[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+[1m[96mhelp[0m: use `'_` for type paths
+     [1m[94m|[0m
+[1m[94m9853[0m [1m[94m| [0m    ) -> Option<ConnectionId[92m<'_>[0m> {
+     [1m[94m|[0m                             [92m++++[0m
+
+[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+    [1m[94m--> [0mquiche/src/lib.rs:9864:27
+     [1m[94m|[0m
+[1m[94m9864[0m [1m[94m|[0m     pub fn destination_id(&self) -> ConnectionId {
+     [1m[94m|[0m                           [1m[33m^^^^^[0m     [1m[33m^^^^^^^^^^^^[0m [1m[33mthe same lifetime is hidden here[0m
+     [1m[94m|[0m                           [1m[33m|[0m
+     [1m[94m|[0m                           [1m[33mthe lifetime is elided here[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+[1m[96mhelp[0m: use `'_` for type paths
+     [1m[94m|[0m
+[1m[94m9864[0m [1m[94m| [0m    pub fn destination_id(&self) -> ConnectionId[92m<'_>[0m {
+     [1m[94m|[0m                                                 [92m++++[0m
+
+[1m[33mwarning[0m[1m: missing documentation for a module[0m
+     [1m[94m--> [0mquiche/src/lib.rs:22854:1
+      [1m[94m|[0m
+[1m[94m22854[0m [1m[94m|[0m pub mod scheduling;
+      [1m[94m|[0m [1m[33m^^^^^^^^^^^^^^^^^^[0m
+      [1m[94m|[0m
+[1m[92mnote[0m: the lint level is defined here
+     [1m[94m--> [0mquiche/src/lib.rs:379:9
+      [1m[94m|[0m
+[1m[94m  379[0m [1m[94m|[0m #![warn(missing_docs)]
+      [1m[94m|[0m         [1m[92m^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+    [1m[94m--> [0mquiche/src/cid.rs:1168:23
+     [1m[94m|[0m
+[1m[94m1168[0m [1m[94m|[0m     pub fn scids_iter(&self) -> impl Iterator<Item = &ConnectionId> {
+     [1m[94m|[0m                       [1m[33m^^^^^[0m                          [1m[33m^^^^^^^^^^^^^[0m
+     [1m[94m|[0m                       [1m[33m|[0m                              [1m[33m||[0m
+     [1m[94m|[0m                       [1m[33m|[0m                              [1m[33m|the same lifetime is hidden here[0m
+     [1m[94m|[0m                       [1m[33m|[0m                              [1m[33mthe same lifetime is elided here[0m
+     [1m[94m|[0m                       [1m[33mthe lifetime is elided here[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+[1m[96mhelp[0m: use `'_` for type paths
+     [1m[94m|[0m
+[1m[94m1168[0m [1m[94m| [0m    pub fn scids_iter(&self) -> impl Iterator<Item = &ConnectionId[92m<'_>[0m> {
+     [1m[94m|[0m                                                                   [92m++++[0m
+
+[1m[33mwarning[0m[1m: missing documentation for a struct[0m
+ [1m[94m--> [0mquiche/src/scheduling.rs:5:1
+  [1m[94m|[0m
+[1m[94m5[0m [1m[94m|[0m pub struct StreamMessageInfo {
+  [1m[94m|[0m [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: missing documentation for a struct field[0m
+ [1m[94m--> [0mquiche/src/scheduling.rs:6:5
+  [1m[94m|[0m
+[1m[94m6[0m [1m[94m|[0m     pub stream_id: u64,
+  [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: missing documentation for a struct[0m
+  [1m[94m--> [0mquiche/src/scheduling.rs:18:1
+   [1m[94m|[0m
+[1m[94m18[0m [1m[94m|[0m pub struct PathInfo {
+   [1m[94m|[0m [1m[33m^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: missing documentation for a struct field[0m
+  [1m[94m--> [0mquiche/src/scheduling.rs:19:5
+   [1m[94m|[0m
+[1m[94m19[0m [1m[94m|[0m     pub path_id: u64,
+   [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: missing documentation for a struct field[0m
+  [1m[94m--> [0mquiche/src/scheduling.rs:20:5
+   [1m[94m|[0m
+[1m[94m20[0m [1m[94m|[0m     pub queue_bytes: usize,
+   [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: missing documentation for a struct field[0m
+  [1m[94m--> [0mquiche/src/scheduling.rs:21:5
+   [1m[94m|[0m
+[1m[94m21[0m [1m[94m|[0m     pub bandwidth_bytes_per_ms: f64,
+   [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: missing documentation for a struct field[0m
+  [1m[94m--> [0mquiche/src/scheduling.rs:22:5
+   [1m[94m|[0m
+[1m[94m22[0m [1m[94m|[0m     pub one_way_delay_ms: f64,
+   [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: missing documentation for a type alias[0m
+  [1m[94m--> [0mquiche/src/scheduling.rs:25:1
+   [1m[94m|[0m
+[1m[94m25[0m [1m[94m|[0m pub type PathAssignment = [Option<u64>; 2];
+   [1m[94m|[0m [1m[33m^^^^^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: missing documentation for a function[0m
+  [1m[94m--> [0mquiche/src/scheduling.rs:27:1
+   [1m[94m|[0m
+[1m[94m27[0m [1m[94m|[0m [1m[33m/[0m pub fn schedule(
+[1m[94m28[0m [1m[94m|[0m [1m[33m|[0m     scheme: &str,
+[1m[94m29[0m [1m[94m|[0m [1m[33m|[0m     streams: &[StreamMessageInfo],
+[1m[94m30[0m [1m[94m|[0m [1m[33m|[0m     paths: &HashMap<u64, PathInfo>, 
+[1m[94m31[0m [1m[94m|[0m [1m[33m|[0m     sent_streams: &mut PathAssignment,
+[1m[94m32[0m [1m[94m|[0m [1m[33m|[0m ) -> PathAssignment {
+   [1m[94m|[0m [1m[33m|___________________^[0m
+
+[1m[33mwarning[0m[1m: variable `Q` should have a snake case name[0m
+   [1m[94m--> [0mquiche/src/scheduling.rs:107:13
+    [1m[94m|[0m
+[1m[94m107[0m [1m[94m|[0m     let mut Q = [0usize; 2];
+    [1m[94m|[0m             [1m[33m^[0m [1m[33mhelp: convert the identifier to snake case: `q`[0m
+
+[1m[33mwarning[0m[1m: variable `B` should have a snake case name[0m
+   [1m[94m--> [0mquiche/src/scheduling.rs:108:13
+    [1m[94m|[0m
+[1m[94m108[0m [1m[94m|[0m     let mut B = [0f64; 2];
+    [1m[94m|[0m             [1m[33m^[0m [1m[33mhelp: convert the identifier to snake case: `b`[0m
+
+[1m[33mwarning[0m[1m: variable `L` should have a snake case name[0m
+   [1m[94m--> [0mquiche/src/scheduling.rs:109:13
+    [1m[94m|[0m
+[1m[94m109[0m [1m[94m|[0m     let mut L = [0f64; 2];
+    [1m[94m|[0m             [1m[33m^[0m [1m[33mhelp: convert the identifier to snake case: `l`[0m
+
+[1m[33mwarning[0m[1m: variable `D` should have a snake case name[0m
+   [1m[94m--> [0mquiche/src/scheduling.rs:212:17
+    [1m[94m|[0m
+[1m[94m212[0m [1m[94m|[0m             let D = streams_map.get(&stream_id).map(|resp| resp.total_bytes).unwrap();
+    [1m[94m|[0m                 [1m[33m^[0m [1m[33mhelp: convert the identifier to snake case: `d`[0m
+
+[1m[33mwarning[0m[1m: variable `R` should have a snake case name[0m
+   [1m[94m--> [0mquiche/src/scheduling.rs:213:17
+    [1m[94m|[0m
+[1m[94m213[0m [1m[94m|[0m             let R = (((Q[0] + D) as f64/B[0]) + L[0]) - (((Q[1] + D) as f64/B[1]) + L[1]);
+    [1m[94m|[0m                 [1m[33m^[0m [1m[33mhelp: convert the identifier to snake case: `r`[0m
+
+[1m[33mwarning[0m[1m: variable `C` should have a snake case name[0m
+   [1m[94m--> [0mquiche/src/scheduling.rs:214:17
+    [1m[94m|[0m
+[1m[94m214[0m [1m[94m|[0m             let C = (Q[1] + D) as f64/B[1];
+    [1m[94m|[0m                 [1m[33m^[0m [1m[33mhelp: convert the identifier to snake case (notice the capitalization): `c`[0m
+
+[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+   [1m[94m--> [0mquiche/src/stream/mod.rs:580:20
+    [1m[94m|[0m
+[1m[94m580[0m [1m[94m|[0m     pub fn blocked(&self) -> hash_map::Iter<u64, u64> {
+    [1m[94m|[0m                    [1m[33m^^^^^[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mthe same lifetime is hidden here[0m
+    [1m[94m|[0m                    [1m[33m|[0m
+    [1m[94m|[0m                    [1m[33mthe lifetime is elided here[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+[1m[96mhelp[0m: use `'_` for type paths
+    [1m[94m|[0m
+[1m[94m580[0m [1m[94m| [0m    pub fn blocked(&self) -> hash_map::Iter<[92m'_, [0mu64, u64> {
+    [1m[94m|[0m                                             [92m+++[0m
+
+[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+   [1m[94m--> [0mquiche/src/stream/mod.rs:585:18
+    [1m[94m|[0m
+[1m[94m585[0m [1m[94m|[0m     pub fn reset(&self) -> hash_map::Iter<u64, (u64, u64)> {
+    [1m[94m|[0m                  [1m[33m^^^^^[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mthe same lifetime is hidden here[0m
+    [1m[94m|[0m                  [1m[33m|[0m
+    [1m[94m|[0m                  [1m[33mthe lifetime is elided here[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+[1m[96mhelp[0m: use `'_` for type paths
+    [1m[94m|[0m
+[1m[94m585[0m [1m[94m| [0m    pub fn reset(&self) -> hash_map::Iter<[92m'_, [0mu64, (u64, u64)> {
+    [1m[94m|[0m                                           [92m+++[0m
+
+[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+   [1m[94m--> [0mquiche/src/stream/mod.rs:590:20
+    [1m[94m|[0m
+[1m[94m590[0m [1m[94m|[0m     pub fn stopped(&self) -> hash_map::Iter<u64, u64> {
+    [1m[94m|[0m                    [1m[33m^^^^^[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mthe same lifetime is hidden here[0m
+    [1m[94m|[0m                    [1m[33m|[0m
+    [1m[94m|[0m                    [1m[33mthe lifetime is elided here[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+[1m[96mhelp[0m: use `'_` for type paths
+    [1m[94m|[0m
+[1m[94m590[0m [1m[94m| [0m    pub fn stopped(&self) -> hash_map::Iter<[92m'_, [0mu64, u64> {
+    [1m[94m|[0m                                             [92m+++[0m
+
+[1m[33mwarning[0m: `quiche` (lib) generated 37 warnings (run `cargo fix --lib -p quiche` to apply 19 suggestions)
+[1m[33mwarning[0m[1m: unused import: `quiche::scheduling`[0m
+  [1m[94m--> [0mapps/src/client_xr.rs:53:5
+   [1m[94m|[0m
+[1m[94m53[0m [1m[94m|[0m use quiche::scheduling;
+   [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unreachable statement[0m
+    [1m[94m--> [0mapps/src/common.rs:1846:9
+     [1m[94m|[0m
+[1m[94m1824[0m [1m[94m|[0m             return true;
+     [1m[94m|[0m             [1m[94m-----------[0m [1m[94many code following this expression is unreachable[0m
+[1m[94m...[0m
+[1m[94m1846[0m [1m[94m|[0m         debug!("Milind: requests sent {}", self.reqs_sent);
+     [1m[94m|[0m         [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[33munreachable statement[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(unreachable_code)]` (part of `#[warn(unused)]`) on by default
+     [1m[94m= [0m[1mnote[0m: this warning originates in the macro `$crate::log` which comes from the expansion of the macro `debug` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+[1m[33mwarning[0m[1m: unused import: `std::io::prelude`[0m
+  [1m[94m--> [0mapps/src/common.rs:33:5
+   [1m[94m|[0m
+[1m[94m33[0m [1m[94m|[0m use std::io::prelude::*;
+   [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: unused variable: `application_start`[0m
+    [1m[94m--> [0mapps/src/client_biphony.rs:1026:49
+     [1m[94m|[0m
+[1m[94m1026[0m [1m[94m|[0m fn spawn_request_thread(trace: Vec<TraceEntry>, application_start: Instant,
+     [1m[94m|[0m                                                 [1m[33m^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_application_start`[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: value assigned to `force_stream_ids` is never read[0m
+    [1m[94m--> [0mapps/src/client_xr.rs:875:54
+     [1m[94m|[0m
+[1m[94m 875[0m [1m[94m|[0m           let mut force_stream_ids: [Option<u64>; 2] = [None, None];
+     [1m[94m|[0m                                                        [1m[33m^^^^^^^^^^^^[0m [1m[33mthis value is reassigned later and never used[0m
+[1m[94m...[0m
+[1m[94m1242[0m [1m[94m|[0m [1m[94m/[0m         force_stream_ids = quiche::scheduling::schedule(
+[1m[94m1243[0m [1m[94m|[0m [1m[94m|[0m             steering_scheme,
+[1m[94m1244[0m [1m[94m|[0m [1m[94m|[0m             &stream_infos,
+[1m[94m1245[0m [1m[94m|[0m [1m[94m|[0m             &path_infos,
+[1m[94m1246[0m [1m[94m|[0m [1m[94m|[0m             &mut streams_sent,
+[1m[94m1247[0m [1m[94m|[0m [1m[94m|[0m         );
+     [1m[94m|[0m [1m[94m|_________-[0m [1m[94m`force_stream_ids` is overwritten here before the previous value is read[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(unused_assignments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: value assigned to `total_write` is never read[0m
+    [1m[94m--> [0mapps/src/client_xr.rs:876:31
+     [1m[94m|[0m
+[1m[94m 876[0m [1m[94m|[0m         let mut total_write = 0;
+     [1m[94m|[0m                               [1m[33m^[0m [1m[33mthis value is reassigned later and never used[0m
+[1m[94m...[0m
+[1m[94m1351[0m [1m[94m|[0m                 total_write = 0;
+     [1m[94m|[0m                 [1m[94m---------------[0m [1m[94m`total_write` is overwritten here before the previous value is read[0m
+
+[1m[33mwarning[0m[1m: value assigned to `dst_info` is never read[0m
+    [1m[94m--> [0mapps/src/client_xr.rs:877:54
+     [1m[94m|[0m
+[1m[94m 877[0m [1m[94m|[0m         let mut dst_info: Option<quiche::SendInfo> = None;
+     [1m[94m|[0m                                                      [1m[33m^^^^[0m [1m[33mthis value is reassigned later and never used[0m
+[1m[94m...[0m
+[1m[94m1350[0m [1m[94m|[0m                 dst_info = None;
+     [1m[94m|[0m                 [1m[94m---------------[0m [1m[94m`dst_info` is overwritten here before the previous value is read[0m
+
+[1m[33mwarning[0m[1m: unused variable: `application_start`[0m
+    [1m[94m--> [0mapps/src/client_xr.rs:1704:51
+     [1m[94m|[0m
+[1m[94m1704[0m [1m[94m|[0m fn spawn_request_thread(trace: Vec<XRTraceEntry>, application_start: Instant,
+     [1m[94m|[0m                                                   [1m[33m^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_application_start`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `conn`[0m
+   [1m[94m--> [0mapps/src/common.rs:807:20
+    [1m[94m|[0m
+[1m[94m807[0m [1m[94m|[0m         &mut self, conn: &mut quiche::Connection, target_path: &Option<String>, 
+    [1m[94m|[0m                    [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_conn`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `target_path`[0m
+   [1m[94m--> [0mapps/src/common.rs:807:51
+    [1m[94m|[0m
+[1m[94m807[0m [1m[94m|[0m         &mut self, conn: &mut quiche::Connection, target_path: &Option<String>, 
+    [1m[94m|[0m                                                   [1m[33m^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_target_path`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `trace_entry`[0m
+   [1m[94m--> [0mapps/src/common.rs:808:9
+    [1m[94m|[0m
+[1m[94m808[0m [1m[94m|[0m         trace_entry: TraceEntry,
+    [1m[94m|[0m         [1m[33m^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_trace_entry`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `conn`[0m
+   [1m[94m--> [0mapps/src/common.rs:814:20
+    [1m[94m|[0m
+[1m[94m814[0m [1m[94m|[0m         &mut self, conn: &mut quiche::Connection, target_path: &Option<String>, 
+    [1m[94m|[0m                    [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_conn`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `target_path`[0m
+   [1m[94m--> [0mapps/src/common.rs:814:51
+    [1m[94m|[0m
+[1m[94m814[0m [1m[94m|[0m         &mut self, conn: &mut quiche::Connection, target_path: &Option<String>, 
+    [1m[94m|[0m                                                   [1m[33m^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_target_path`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `trace_entry`[0m
+   [1m[94m--> [0mapps/src/common.rs:815:9
+    [1m[94m|[0m
+[1m[94m815[0m [1m[94m|[0m         trace_entry: XRTraceEntry, partial_requests_xr: &mut HashMap<u64, PartialRequestXRClient>,
+    [1m[94m|[0m         [1m[33m^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_trace_entry`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `partial_requests_xr`[0m
+   [1m[94m--> [0mapps/src/common.rs:815:36
+    [1m[94m|[0m
+[1m[94m815[0m [1m[94m|[0m         trace_entry: XRTraceEntry, partial_requests_xr: &mut HashMap<u64, PartialRequestXRClient>,
+    [1m[94m|[0m                                    [1m[33m^^^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_partial_requests_xr`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `large_buffer`[0m
+   [1m[94m--> [0mapps/src/common.rs:816:9
+    [1m[94m|[0m
+[1m[94m816[0m [1m[94m|[0m         large_buffer: &[u8],
+    [1m[94m|[0m         [1m[33m^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_large_buffer`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `conn`[0m
+   [1m[94m--> [0mapps/src/common.rs:822:20
+    [1m[94m|[0m
+[1m[94m822[0m [1m[94m|[0m         &mut self, conn: &mut quiche::Connection,
+    [1m[94m|[0m                    [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_conn`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `partial_requests_xr`[0m
+   [1m[94m--> [0mapps/src/common.rs:823:9
+    [1m[94m|[0m
+[1m[94m823[0m [1m[94m|[0m         partial_requests_xr: &mut HashMap<u64, PartialRequestXRClient>, stream_id: u64,
+    [1m[94m|[0m         [1m[33m^^^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_partial_requests_xr`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `stream_id`[0m
+   [1m[94m--> [0mapps/src/common.rs:823:73
+    [1m[94m|[0m
+[1m[94m823[0m [1m[94m|[0m         partial_requests_xr: &mut HashMap<u64, PartialRequestXRClient>, stream_id: u64,
+    [1m[94m|[0m                                                                         [1m[33m^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_stream_id`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `conn`[0m
+   [1m[94m--> [0mapps/src/common.rs:847:20
+    [1m[94m|[0m
+[1m[94m847[0m [1m[94m|[0m         &mut self, conn: &mut quiche::Connection, buf: &mut [u8],
+    [1m[94m|[0m                    [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_conn`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `buf`[0m
+   [1m[94m--> [0mapps/src/common.rs:847:51
+    [1m[94m|[0m
+[1m[94m847[0m [1m[94m|[0m         &mut self, conn: &mut quiche::Connection, buf: &mut [u8],
+    [1m[94m|[0m                                                   [1m[33m^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_buf`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `req_start`[0m
+   [1m[94m--> [0mapps/src/common.rs:848:9
+    [1m[94m|[0m
+[1m[94m848[0m [1m[94m|[0m         req_start: &std::time::Instant,
+    [1m[94m|[0m         [1m[33m^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_req_start`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `conn`[0m
+   [1m[94m--> [0mapps/src/common.rs:854:20
+    [1m[94m|[0m
+[1m[94m854[0m [1m[94m|[0m         &mut self, conn: &mut quiche::Connection, buf: &mut [u8],
+    [1m[94m|[0m                    [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_conn`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `buf`[0m
+   [1m[94m--> [0mapps/src/common.rs:854:51
+    [1m[94m|[0m
+[1m[94m854[0m [1m[94m|[0m         &mut self, conn: &mut quiche::Connection, buf: &mut [u8],
+    [1m[94m|[0m                                                   [1m[33m^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_buf`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `req_start`[0m
+   [1m[94m--> [0mapps/src/common.rs:855:9
+    [1m[94m|[0m
+[1m[94m855[0m [1m[94m|[0m         req_start: &std::time::Instant,
+    [1m[94m|[0m         [1m[33m^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_req_start`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `conn`[0m
+   [1m[94m--> [0mapps/src/common.rs:875:20
+    [1m[94m|[0m
+[1m[94m875[0m [1m[94m|[0m         &mut self, conn: &mut quiche::Connection,
+    [1m[94m|[0m                    [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_conn`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `partial_requests`[0m
+   [1m[94m--> [0mapps/src/common.rs:876:9
+    [1m[94m|[0m
+[1m[94m876[0m [1m[94m|[0m         partial_requests: &mut HashMap<u64, PartialRequest>,
+    [1m[94m|[0m         [1m[33m^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_partial_requests`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `partial_responses`[0m
+   [1m[94m--> [0mapps/src/common.rs:877:9
+    [1m[94m|[0m
+[1m[94m877[0m [1m[94m|[0m         partial_responses: &mut HashMap<u64, PartialResponse>, root: &str,
+    [1m[94m|[0m         [1m[33m^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_partial_responses`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `root`[0m
+   [1m[94m--> [0mapps/src/common.rs:877:64
+    [1m[94m|[0m
+[1m[94m877[0m [1m[94m|[0m         partial_responses: &mut HashMap<u64, PartialResponse>, root: &str,
+    [1m[94m|[0m                                                                [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_root`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `index`[0m
+   [1m[94m--> [0mapps/src/common.rs:878:9
+    [1m[94m|[0m
+[1m[94m878[0m [1m[94m|[0m         index: &str, buf: &mut [u8], large_buffer: &[u8],
+    [1m[94m|[0m         [1m[33m^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_index`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `buf`[0m
+   [1m[94m--> [0mapps/src/common.rs:878:22
+    [1m[94m|[0m
+[1m[94m878[0m [1m[94m|[0m         index: &str, buf: &mut [u8], large_buffer: &[u8],
+    [1m[94m|[0m                      [1m[33m^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_buf`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `large_buffer`[0m
+   [1m[94m--> [0mapps/src/common.rs:878:38
+    [1m[94m|[0m
+[1m[94m878[0m [1m[94m|[0m         index: &str, buf: &mut [u8], large_buffer: &[u8],
+    [1m[94m|[0m                                      [1m[33m^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_large_buffer`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `conn`[0m
+   [1m[94m--> [0mapps/src/common.rs:884:20
+    [1m[94m|[0m
+[1m[94m884[0m [1m[94m|[0m         &mut self, conn: &mut quiche::Connection,
+    [1m[94m|[0m                    [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_conn`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `partial_requests`[0m
+   [1m[94m--> [0mapps/src/common.rs:885:9
+    [1m[94m|[0m
+[1m[94m885[0m [1m[94m|[0m         partial_requests: &mut HashMap<u64, PartialRequest>,
+    [1m[94m|[0m         [1m[33m^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_partial_requests`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `partial_responses`[0m
+   [1m[94m--> [0mapps/src/common.rs:886:9
+    [1m[94m|[0m
+[1m[94m886[0m [1m[94m|[0m         partial_responses: &mut HashMap<u64, PartialResponse>, root: &str,
+    [1m[94m|[0m         [1m[33m^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_partial_responses`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `root`[0m
+   [1m[94m--> [0mapps/src/common.rs:886:64
+    [1m[94m|[0m
+[1m[94m886[0m [1m[94m|[0m         partial_responses: &mut HashMap<u64, PartialResponse>, root: &str,
+    [1m[94m|[0m                                                                [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_root`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `index`[0m
+   [1m[94m--> [0mapps/src/common.rs:887:9
+    [1m[94m|[0m
+[1m[94m887[0m [1m[94m|[0m         index: &str, buf: &mut [u8], large_buffer: &[u8],
+    [1m[94m|[0m         [1m[33m^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_index`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `buf`[0m
+   [1m[94m--> [0mapps/src/common.rs:887:22
+    [1m[94m|[0m
+[1m[94m887[0m [1m[94m|[0m         index: &str, buf: &mut [u8], large_buffer: &[u8],
+    [1m[94m|[0m                      [1m[33m^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_buf`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `large_buffer`[0m
+   [1m[94m--> [0mapps/src/common.rs:887:38
+    [1m[94m|[0m
+[1m[94m887[0m [1m[94m|[0m         index: &str, buf: &mut [u8], large_buffer: &[u8],
+    [1m[94m|[0m                                      [1m[33m^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_large_buffer`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `conn`[0m
+   [1m[94m--> [0mapps/src/common.rs:893:20
+    [1m[94m|[0m
+[1m[94m893[0m [1m[94m|[0m         &mut self, conn: &mut quiche::Connection,
+    [1m[94m|[0m                    [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_conn`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `partial_requests`[0m
+   [1m[94m--> [0mapps/src/common.rs:894:9
+    [1m[94m|[0m
+[1m[94m894[0m [1m[94m|[0m         partial_requests: &mut HashMap<u64, PartialRequest>,
+    [1m[94m|[0m         [1m[33m^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_partial_requests`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `delayed_responses`[0m
+   [1m[94m--> [0mapps/src/common.rs:895:9
+    [1m[94m|[0m
+[1m[94m895[0m [1m[94m|[0m         delayed_responses: &mut BinaryHeap<Reverse<DelayedResponse>>,
+    [1m[94m|[0m         [1m[33m^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_delayed_responses`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `buf`[0m
+   [1m[94m--> [0mapps/src/common.rs:896:9
+    [1m[94m|[0m
+[1m[94m896[0m [1m[94m|[0m         buf: &mut [u8], 
+    [1m[94m|[0m         [1m[33m^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_buf`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `conn`[0m
+   [1m[94m--> [0mapps/src/common.rs:902:20
+    [1m[94m|[0m
+[1m[94m902[0m [1m[94m|[0m         &mut self, conn: &mut quiche::Connection,
+    [1m[94m|[0m                    [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_conn`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `partial_responses`[0m
+   [1m[94m--> [0mapps/src/common.rs:903:9
+    [1m[94m|[0m
+[1m[94m903[0m [1m[94m|[0m         partial_responses: &mut HashMap<u64, PartialResponse>,
+    [1m[94m|[0m         [1m[33m^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_partial_responses`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `delayed_responses`[0m
+   [1m[94m--> [0mapps/src/common.rs:904:9
+    [1m[94m|[0m
+[1m[94m904[0m [1m[94m|[0m         delayed_responses: &mut BinaryHeap<Reverse<DelayedResponse>>,
+    [1m[94m|[0m         [1m[33m^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_delayed_responses`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `large_buffer`[0m
+   [1m[94m--> [0mapps/src/common.rs:905:9
+    [1m[94m|[0m
+[1m[94m905[0m [1m[94m|[0m         large_buffer: &[u8], 
+    [1m[94m|[0m         [1m[33m^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_large_buffer`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `conn`[0m
+   [1m[94m--> [0mapps/src/common.rs:917:20
+    [1m[94m|[0m
+[1m[94m917[0m [1m[94m|[0m         &mut self, conn: &mut quiche::Connection,
+    [1m[94m|[0m                    [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_conn`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `partial_responses`[0m
+   [1m[94m--> [0mapps/src/common.rs:918:9
+    [1m[94m|[0m
+[1m[94m918[0m [1m[94m|[0m         partial_responses: &mut HashMap<u64, PartialResponse>, stream_id: u64,
+    [1m[94m|[0m         [1m[33m^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_partial_responses`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `stream_id`[0m
+   [1m[94m--> [0mapps/src/common.rs:918:64
+    [1m[94m|[0m
+[1m[94m918[0m [1m[94m|[0m         partial_responses: &mut HashMap<u64, PartialResponse>, stream_id: u64,
+    [1m[94m|[0m                                                                [1m[33m^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_stream_id`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `target_path`[0m
+    [1m[94m--> [0mapps/src/common.rs:1143:51
+     [1m[94m|[0m
+[1m[94m1143[0m [1m[94m|[0m         &mut self, conn: &mut quiche::Connection, target_path: &Option<String>,
+     [1m[94m|[0m                                                   [1m[33m^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_target_path`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `root`[0m
+    [1m[94m--> [0mapps/src/common.rs:1376:64
+     [1m[94m|[0m
+[1m[94m1376[0m [1m[94m|[0m         partial_responses: &mut HashMap<u64, PartialResponse>, root: &str,
+     [1m[94m|[0m                                                                [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_root`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `index`[0m
+    [1m[94m--> [0mapps/src/common.rs:1377:9
+     [1m[94m|[0m
+[1m[94m1377[0m [1m[94m|[0m         index: &str, buf: &mut [u8], large_buffer: &[u8]
+     [1m[94m|[0m         [1m[33m^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_index`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `root`[0m
+    [1m[94m--> [0mapps/src/common.rs:1924:64
+     [1m[94m|[0m
+[1m[94m1924[0m [1m[94m|[0m         partial_responses: &mut HashMap<u64, PartialResponse>, root: &str,
+     [1m[94m|[0m                                                                [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_root`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `index`[0m
+    [1m[94m--> [0mapps/src/common.rs:1925:9
+     [1m[94m|[0m
+[1m[94m1925[0m [1m[94m|[0m         index: &str, buf: &mut [u8], large_buffer: &[u8]
+     [1m[94m|[0m         [1m[33m^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_index`[0m
+
+[1m[33mwarning[0m[1m: unused import: `std::pin::pin`[0m
+  [1m[94m--> [0mtokio-quiche/src/metrics/tokio_task.rs:41:5
+   [1m[94m|[0m
+[1m[94m41[0m [1m[94m|[0m use std::pin::pin;
+   [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+  [1m[94m--> [0mtokio-quiche/src/quic/io/gso.rs:83:19
+   [1m[94m|[0m
+[1m[94m83[0m [1m[94m|[0m     fn make_cmsg(&'_ self) -> ControlMessage {
+   [1m[94m|[0m                   [1m[33m^^[0m          [1m[33m^^^^^^^^^^^^^^[0m [1m[33mthe same lifetime is hidden here[0m
+   [1m[94m|[0m                   [1m[33m|[0m
+   [1m[94m|[0m                   [1m[33mthe lifetime is elided here[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+   [1m[94m= [0m[1mnote[0m: `#[warn(mismatched_lifetime_syntaxes)]` on by default
+[1m[96mhelp[0m: use `'_` for type paths
+   [1m[94m|[0m
+[1m[94m83[0m [1m[94m| [0m    fn make_cmsg(&'_ self) -> ControlMessage[92m<'_>[0m {
+   [1m[94m|[0m                                             [92m++++[0m
+
+[1m[33mwarning[0m[1m: hiding a lifetime that's elided elsewhere is confusing[0m
+   [1m[94m--> [0mtokio-quiche/src/socket/listener.rs:100:14
+    [1m[94m|[0m
+[1m[94m100[0m [1m[94m|[0m     fn as_fd(&self) -> BorrowedFd {
+    [1m[94m|[0m              [1m[33m^^^^^[0m     [1m[33m^^^^^^^^^^[0m [1m[33mthe same lifetime is hidden here[0m
+    [1m[94m|[0m              [1m[33m|[0m
+    [1m[94m|[0m              [1m[33mthe lifetime is elided here[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: the same lifetime is referred to in inconsistent ways, making the signature confusing
+[1m[96mhelp[0m: use `'_` for type paths
+    [1m[94m|[0m
+[1m[94m100[0m [1m[94m| [0m    fn as_fd(&self) -> BorrowedFd[92m<'_>[0m {
+    [1m[94m|[0m                                  [92m++++[0m
+
+[1m[33mwarning[0m: `quiche_apps` (lib) generated 55 warnings (run `cargo fix --lib -p quiche_apps` to apply 50 suggestions)
+[1m[33mwarning[0m: `tokio-quiche` (lib) generated 3 warnings (run `cargo fix --lib -p tokio-quiche` to apply 3 suggestions)
+[1m[33mwarning[0m[1m: unnecessary parentheses around `if` condition[0m
+   [1m[94m--> [0mapps/src/bin/web_simulator.rs:154:32
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m [1m[94m...[0m                   if (size_bytes != 0) {
+    [1m[94m|[0m                          [1m[33m^[0m               [1m[33m^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_parens)]` (part of `#[warn(unused)]`) on by default
+[1m[96mhelp[0m: remove these parentheses
+    [1m[94m|[0m
+[1m[94m154[0m [91m- [0m                            if [91m([0msize_bytes != 0[91m)[0m {
+[1m[94m154[0m [92m+ [0m                            if size_bytes != 0[92m [0m {
+    [1m[94m|[0m
+
+[1m[33mwarning[0m[1m: value assigned to `job_opt` is never read[0m
+   [1m[94m--> [0mapps/src/bin/web_simulator.rs:123:51
+    [1m[94m|[0m
+[1m[94m123[0m [1m[94m|[0m                 let mut job_opt: Option<String> = None;
+    [1m[94m|[0m                                                   [1m[33m^^^^[0m [1m[33mthis value is reassigned later and never used[0m
+[1m[94m...[0m
+[1m[94m133[0m [1m[94m|[0m                     job_opt = q.pop_front();
+    [1m[94m|[0m                     [1m[94m-------[0m [1m[94m`job_opt` is overwritten here before the previous value is read[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_assignments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: value assigned to `duration` is never read[0m
+   [1m[94m--> [0mapps/src/bin/web_simulator.rs:150:48
+    [1m[94m|[0m
+[1m[94m150[0m [1m[94m|[0m [1m[94m...[0m                   let mut duration = (end - start).max(0.0) as u64;
+    [1m[94m|[0m                                          [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mthis value is reassigned later and never used[0m
+[1m[94m...[0m
+[1m[94m159[0m [1m[94m|[0m [1m[94m...[0m                   duration = 60;
+    [1m[94m|[0m                       [1m[94m-------------[0m [1m[94m`duration` is overwritten here before the previous value is read[0m
+
+[1m[33mwarning[0m[1m: field `duration` is never read[0m
+  [1m[94m--> [0mapps/src/bin/web_simulator.rs:11:5
+   [1m[94m|[0m
+[1m[94m 9[0m [1m[94m|[0m struct DepEdge {
+   [1m[94m|[0m        [1m[94m-------[0m [1m[94mfield in this struct[0m
+[1m[94m10[0m [1m[94m|[0m     activity_id: String,
+[1m[94m11[0m [1m[94m|[0m     duration: f32,
+   [1m[94m|[0m     [1m[33m^^^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `DepEdge` has derived impls for the traits `Debug` and `Clone`, but these are intentionally ignored during dead code analysis
+   [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused import: `std::array`[0m
+  [1m[94m--> [0mapps/src/bin/quiche-server-xr.rs:30:5
+   [1m[94m|[0m
+[1m[94m30[0m [1m[94m|[0m use std::array;
+   [1m[94m|[0m     [1m[33m^^^^^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused import: `std::convert::TryFrom`[0m
+  [1m[94m--> [0mapps/src/bin/quiche-server-xr.rs:39:5
+   [1m[94m|[0m
+[1m[94m39[0m [1m[94m|[0m use std::convert::TryFrom;
+   [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: unused import: `std::path`[0m
+  [1m[94m--> [0mapps/src/bin/quiche-server-xr.rs:41:5
+   [1m[94m|[0m
+[1m[94m41[0m [1m[94m|[0m use std::path;
+   [1m[94m|[0m     [1m[33m^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: unused import: `std::time::Instant`[0m
+  [1m[94m--> [0mapps/src/bin/quiche-server-xr.rs:45:5
+   [1m[94m|[0m
+[1m[94m45[0m [1m[94m|[0m use std::time::Instant;
+   [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: unused import: `quiche::scheduling`[0m
+  [1m[94m--> [0mapps/src/bin/quiche-server-xr.rs:58:5
+   [1m[94m|[0m
+[1m[94m58[0m [1m[94m|[0m use quiche::scheduling;
+   [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: value assigned to `force_stream_ids` is never read[0m
+    [1m[94m--> [0mapps/src/bin/quiche-server-xr.rs:841:58
+     [1m[94m|[0m
+[1m[94m 841[0m [1m[94m|[0m               let mut force_stream_ids: [Option<u64>; 2] = [None, None];
+     [1m[94m|[0m                                                            [1m[33m^^^^^^^^^^^^[0m [1m[33mthis value is reassigned later and never used[0m
+[1m[94m...[0m
+[1m[94m1205[0m [1m[94m|[0m [1m[94m/[0m             force_stream_ids = quiche::scheduling::schedule(
+[1m[94m1206[0m [1m[94m|[0m [1m[94m|[0m                 steering_scheme,
+[1m[94m1207[0m [1m[94m|[0m [1m[94m|[0m                 &stream_infos,
+[1m[94m1208[0m [1m[94m|[0m [1m[94m|[0m                 &path_infos,
+[1m[94m1209[0m [1m[94m|[0m [1m[94m|[0m                 streams_sent.get_mut(&client.client_id).unwrap(),
+[1m[94m1210[0m [1m[94m|[0m [1m[94m|[0m             );
+     [1m[94m|[0m [1m[94m|_____________-[0m [1m[94m`force_stream_ids` is overwritten here before the previous value is read[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(unused_assignments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused import: `std::array`[0m
+  [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:30:5
+   [1m[94m|[0m
+[1m[94m30[0m [1m[94m|[0m use std::array;
+   [1m[94m|[0m     [1m[33m^^^^^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused import: `std::convert::TryFrom`[0m
+  [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:39:5
+   [1m[94m|[0m
+[1m[94m39[0m [1m[94m|[0m use std::convert::TryFrom;
+   [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: unused import: `std::path`[0m
+  [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:41:5
+   [1m[94m|[0m
+[1m[94m41[0m [1m[94m|[0m use std::path;
+   [1m[94m|[0m     [1m[33m^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: variable `sent_stream_id_1` is assigned to, but never used[0m
+   [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:938:25
+    [1m[94m|[0m
+[1m[94m938[0m [1m[94m|[0m                     let mut sent_stream_id_1 = sent_streams_client[1];
+    [1m[94m|[0m                         [1m[33m^^^^^^^^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: consider using `_sent_stream_id_1` instead
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: value assigned to `sent_stream_id_0` is never read[0m
+   [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:947:33
+    [1m[94m|[0m
+[1m[94m947[0m [1m[94m|[0m [1m[94m...[0m                       sent_stream_id_0 = flushable_streams.get(0).copied();
+    [1m[94m|[0m                           [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mthis value is reassigned later and never used[0m
+[1m[94m...[0m
+[1m[94m955[0m [1m[94m|[0m [1m[94m...[0m                   sent_stream_id_0 = flushable_streams.get(0).copied();
+    [1m[94m|[0m                       [1m[94m----------------------------------------------------[0m [1m[94m`sent_stream_id_0` is overwritten here before the previous value is read[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_assignments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: value assigned to `sent_stream_id_0` is never read[0m
+   [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:955:29
+    [1m[94m|[0m
+[1m[94m955[0m [1m[94m|[0m [1m[94m...[0m                   sent_stream_id_0 = flushable_streams.get(0).copied();
+    [1m[94m|[0m                       [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: maybe it is overwritten before being read?
+
+[1m[33mwarning[0m[1m: value assigned to `sent_stream_id_1` is never read[0m
+   [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:961:21
+    [1m[94m|[0m
+[1m[94m961[0m [1m[94m|[0m                     sent_stream_id_1 = None;
+    [1m[94m|[0m                     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: maybe it is overwritten before being read?
+
+[1m[33mwarning[0m[1m: variable `Q` should have a snake case name[0m
+   [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:824:29
+    [1m[94m|[0m
+[1m[94m824[0m [1m[94m|[0m                     let mut Q = [0usize; 2];
+    [1m[94m|[0m                             [1m[33m^[0m [1m[33mhelp: convert the identifier to snake case: `q`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(non_snake_case)]` (part of `#[warn(nonstandard_style)]`) on by default
+
+[1m[33mwarning[0m[1m: variable `B` should have a snake case name[0m
+   [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:825:29
+    [1m[94m|[0m
+[1m[94m825[0m [1m[94m|[0m                     let mut B = [0f64; 2];
+    [1m[94m|[0m                             [1m[33m^[0m [1m[33mhelp: convert the identifier to snake case: `b`[0m
+
+[1m[33mwarning[0m[1m: variable `L` should have a snake case name[0m
+   [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:826:29
+    [1m[94m|[0m
+[1m[94m826[0m [1m[94m|[0m                     let mut L = [0f64; 2];
+    [1m[94m|[0m                             [1m[33m^[0m [1m[33mhelp: convert the identifier to snake case: `l`[0m
+
+[1m[33mwarning[0m[1m: variable `D` should have a snake case name[0m
+   [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:887:33
+    [1m[94m|[0m
+[1m[94m887[0m [1m[94m|[0m [1m[94m...[0m                   let D = client.partial_responses.get(&stream_id).map(|resp| resp.body.len()).unwrap();
+    [1m[94m|[0m                           [1m[33m^[0m [1m[33mhelp: convert the identifier to snake case: `d`[0m
+
+[1m[33mwarning[0m[1m: variable `R` should have a snake case name[0m
+   [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:888:33
+    [1m[94m|[0m
+[1m[94m888[0m [1m[94m|[0m [1m[94m...[0m                   let R = (((Q[0] + D) as f64/B[0]) + L[0]) - (((Q[1] + D) as f64/B[1]) + L[1]);
+    [1m[94m|[0m                           [1m[33m^[0m [1m[33mhelp: convert the identifier to snake case: `r`[0m
+
+[1m[33mwarning[0m[1m: variable `C` should have a snake case name[0m
+   [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:889:33
+    [1m[94m|[0m
+[1m[94m889[0m [1m[94m|[0m [1m[94m...[0m                   let C = (Q[1] + D) as f64/B[1];
+    [1m[94m|[0m                           [1m[33m^[0m [1m[33mhelp: convert the identifier to snake case (notice the capitalization): `c`[0m
+
+[1m[33mwarning[0m[1m: variable `Q` should have a snake case name[0m
+    [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:1010:29
+     [1m[94m|[0m
+[1m[94m1010[0m [1m[94m|[0m                     let mut Q = [0usize; 2];
+     [1m[94m|[0m                             [1m[33m^[0m [1m[33mhelp: convert the identifier to snake case: `q`[0m
+
+[1m[33mwarning[0m[1m: variable `B` should have a snake case name[0m
+    [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:1011:29
+     [1m[94m|[0m
+[1m[94m1011[0m [1m[94m|[0m                     let mut B = [0f64; 2];
+     [1m[94m|[0m                             [1m[33m^[0m [1m[33mhelp: convert the identifier to snake case: `b`[0m
+
+[1m[33mwarning[0m[1m: variable `L` should have a snake case name[0m
+    [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:1012:29
+     [1m[94m|[0m
+[1m[94m1012[0m [1m[94m|[0m                     let mut L = [0f64; 2];
+     [1m[94m|[0m                             [1m[33m^[0m [1m[33mhelp: convert the identifier to snake case: `l`[0m
+
+[1m[33mwarning[0m[1m: variable `D` should have a snake case name[0m
+    [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:1084:33
+     [1m[94m|[0m
+[1m[94m1084[0m [1m[94m|[0m [1m[94m...[0m                   let D = client.partial_responses.get(&stream_id).map(|resp| resp.body.len()).unwrap();
+     [1m[94m|[0m                           [1m[33m^[0m [1m[33mhelp: convert the identifier to snake case: `d`[0m
+
+[1m[33mwarning[0m[1m: variable `R` should have a snake case name[0m
+    [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:1085:33
+     [1m[94m|[0m
+[1m[94m1085[0m [1m[94m|[0m [1m[94m...[0m                   let R = (((Q[0] + D) as f64/B[0]) + L[0]) - (((Q[1] + D) as f64/B[1]) + L[1]);
+     [1m[94m|[0m                           [1m[33m^[0m [1m[33mhelp: convert the identifier to snake case: `r`[0m
+
+[1m[33mwarning[0m[1m: variable `C` should have a snake case name[0m
+    [1m[94m--> [0mapps/src/bin/quiche-server_biphony.rs:1086:33
+     [1m[94m|[0m
+[1m[94m1086[0m [1m[94m|[0m [1m[94m...[0m                   let C = (Q[1] + D) as f64/B[1];
+     [1m[94m|[0m                           [1m[33m^[0m [1m[33mhelp: convert the identifier to snake case (notice the capitalization): `c`[0m
+
+[1m[33mwarning[0m: `quiche_apps` (bin "web_simulator") generated 4 warnings (run `cargo fix --bin "web_simulator" -p quiche_apps` to apply 1 suggestion)
+[1m[33mwarning[0m: `quiche_apps` (bin "quiche-server-xr") generated 6 warnings (run `cargo fix --bin "quiche-server-xr" -p quiche_apps` to apply 5 suggestions)
+[1m[33mwarning[0m: `quiche_apps` (bin "quiche-server_biphony") generated 19 warnings (run `cargo fix --bin "quiche-server_biphony" -p quiche_apps` to apply 3 suggestions)
+[1m[92m    Finished[0m `release` profile [optimized + debuginfo] target(s) in 0.17s
+[?2004h]0;te5ghub@ecchbn02: ~/nsf_agora/biphony[01;32mte5ghub@ecchbn02[00m:[01;34m~/nsf_agora/biphony[00m$ [?2004l
+exit
+
+Script done on 2026-07-06 13:36:40+00:00 [COMMAND_EXIT_CODE="0"]

@@ -1,0 +1,70 @@
+Script started on 2026-07-06 14:37:52+00:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="127" LINES="29"]
+[?2004h]0;te5ghub@ecchbn02: ~/nsf_agora/biphony[01;32mte5ghub@ecchbn02[00m:[01;34m~/nsf_agora/biphony[00m$ cat debug_fix_attempt-2.sh
+[?2004l/home/te5ghub/.cargo/bin/cargo fix --lib -p octets
+/home/te5ghub/.cargo/bin/cargo fix --lib -p quiche 
+/home/te5ghub/.cargo/bin/cargo fix --lib -p quiche_apps 
+/home/te5ghub/.cargo/bin/cargo fix --lib -p tokio-quiche 
+/home/te5ghub/.cargo/bin/cargo fix --bin "web_simulator" -p quiche_apps 
+/home/te5ghub/.cargo/bin/cargo fix --bin "quiche-server-xr" -p quiche_apps 
+/home/te5ghub/.cargo/bin/cargo fix --bin "quiche-server_biphony" -p quiche_apps 
+[?2004h]0;te5ghub@ecchbn02: ~/nsf_agora/biphony[01;32mte5ghub@ecchbn02[00m:[01;34m~/nsf_agora/biphony[00m$ source debug_fix_attempt-2.sh
+[?2004l[1m[91merror[0m: the working directory of this package has uncommitted changes, and `cargo fix` can potentially perform destructive changes; if you'd like to suppress this error pass `--allow-dirty`, or commit the changes to these files:
+
+  * debug_build (dirty)
+  * debug_fix_attempt-2.sh (dirty)
+  * debug_test (dirty)
+  * l1 (dirty)
+
+
+[1m[91merror[0m: the working directory of this package has uncommitted changes, and `cargo fix` can potentially perform destructive changes; if you'd like to suppress this error pass `--allow-dirty`, or commit the changes to these files:
+
+  * debug_build (dirty)
+  * debug_fix_attempt-2.sh (dirty)
+  * debug_test (dirty)
+  * l1 (dirty)
+
+
+[1m[91merror[0m: the working directory of this package has uncommitted changes, and `cargo fix` can potentially perform destructive changes; if you'd like to suppress this error pass `--allow-dirty`, or commit the changes to these files:
+
+  * debug_build (dirty)
+  * debug_fix_attempt-2.sh (dirty)
+  * debug_test (dirty)
+  * l1 (dirty)
+
+
+[1m[91merror[0m: the working directory of this package has uncommitted changes, and `cargo fix` can potentially perform destructive changes; if you'd like to suppress this error pass `--allow-dirty`, or commit the changes to these files:
+
+  * debug_build (dirty)
+  * debug_fix_attempt-2.sh (dirty)
+  * debug_test (dirty)
+  * l1 (dirty)
+
+
+[1m[91merror[0m: the working directory of this package has uncommitted changes, and `cargo fix` can potentially perform destructive changes; if you'd like to suppress this error pass `--allow-dirty`, or commit the changes to these files:
+
+  * debug_build (dirty)
+  * debug_fix_attempt-2.sh (dirty)
+  * debug_test (dirty)
+  * l1 (dirty)
+
+
+[1m[91merror[0m: the working directory of this package has uncommitted changes, and `cargo fix` can potentially perform destructive changes; if you'd like to suppress this error pass `--allow-dirty`, or commit the changes to these files:
+
+  * debug_build (dirty)
+  * debug_fix_attempt-2.sh (dirty)
+  * debug_test (dirty)
+  * l1 (dirty)
+
+
+[1m[91merror[0m: the working directory of this package has uncommitted changes, and `cargo fix` can potentially perform destructive changes; if you'd like to suppress this error pass `--allow-dirty`, or commit the changes to these files:
+
+  * debug_build (dirty)
+  * debug_fix_attempt-2.sh (dirty)
+  * debug_test (dirty)
+  * l1 (dirty)
+
+
+[?2004h]0;te5ghub@ecchbn02: ~/nsf_agora/biphony[01;32mte5ghub@ecchbn02[00m:[01;34m~/nsf_agora/biphony[00m$ [?2004l
+exit
+
+Script done on 2026-07-06 14:38:24+00:00 [COMMAND_EXIT_CODE="101"]
